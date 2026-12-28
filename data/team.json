@@ -175,14 +175,14 @@
     {
       "name": "Maria Cecília",
       "role": "Integrante",
-      "status": "active",
+      "status": "former",
       "photo": "assets/images/equipe/maria-cecilia.webp"
     },
     {
-      "name": "Maryana",
+      "name": "Maryane",
       "role": "Integrante",
       "status": "active",
-      "photo": null
+      "photo": "assets/images/equipe/maryane.jpeg"
     },
     {
       "name": "Matheus",
